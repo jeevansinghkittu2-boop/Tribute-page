@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tribute Page - Dr. APJ Abdul Kalam</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* HERO SECTION */
+.hero{
+    height:100vh;
+    background:url("c:\Users\K vijay raju\Downloads\Certificates\WhatsApp Image 2026-02-18 at 7.50.47 PM.jpeg") center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+}
+
+.hero h1{
+    font-size:50px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* ABOUT SECTION */
+.section{
+    padding:80px 10%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.about p{
+    line-height:1.8;
+    font-size:16px;
+}
+
+/* TIMELINE */
+.timeline{
+    background:#111;
+    color:white;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+    padding:20px;
+    border-left:4px solid #00c6ff;
+}
+
+.timeline-item h3{
+    margin-bottom:10px;
+}
+
+/* QUOTE */
+.quote{
+    background:linear-gradient(45deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    font-size:22px;
+    font-weight:300;
+}
+
+/* FOOTER */
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Dr. A.P.J. Abdul Kalam</h1>
+        <p>Missile Man of India | Scientist | Visionary Leader</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About Him</h2>
+    <div class="about">
+        <img src="c:\Users\K vijay raju\Downloads\Certificates\apj.jpeg" alt="APJ Abdul Kalam">
+        <p>
+            Dr. A.P.J. Abdul Kalam was one of India's most respected scientists and the 11th President of India.
+            Known as the "Missile Man of India", he played a crucial role in India's space and missile development programs.
+            His dedication, humility, and passion for education inspired millions of students across the nation.
+        </p>
+    </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section timeline">
+    <h2>Major Achievements</h2>
+
+    <div class="timeline-item">
+        <h3>1998 – Pokhran Nuclear Tests</h3>
+        <p>Played a leading role in India's successful nuclear tests.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>2002 – 2007</h3>
+        <p>Served as the 11th President of India.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>Bharat Ratna Award</h3>
+        <p>Received India’s highest civilian award for his contributions.</p>
+    </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+    "Dream, Dream, Dream. Dreams transform into thoughts and thoughts result in action."
+</section>
+
+<!-- FOOTER -->
+<footer>
+    Tribute Page Created by Your Name | Internship Project
+</footer>
+
+</body>
+</html>
